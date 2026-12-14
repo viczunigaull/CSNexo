@@ -2,7 +2,7 @@
 
 **Caso:** Caso_DSY1105_003D
 **Asignatura:** DSY1105 · Desarrollo de Aplicaciones Móviles
-**Integrantes:** `[completar nombre y apellido de cada integrante]`
+**Integrantes:** `[Vicente Zuñiga, Francisco Moreno]`
 **Repositorio:** `https://github.com/viczunigaull/CSNexo`
 
 Aplicación móvil (**Kotlin + Jetpack Compose**) y microservicio (**Spring Boot**) para
